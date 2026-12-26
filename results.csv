@@ -1,0 +1,181 @@
+day,plan,metric,value
+1,A: By category,Orders packed,500
+2,A: By category,Orders packed,500
+3,A: By category,Orders packed,500
+4,A: By category,Orders packed,500
+5,A: By category,Orders packed,500
+6,A: By category,Orders packed,500
+7,A: By category,Orders packed,500
+8,A: By category,Orders packed,500
+9,A: By category,Orders packed,500
+10,A: By category,Orders packed,500
+1,A: By category,Distance walked (km),48.5
+2,A: By category,Distance walked (km),46.6
+3,A: By category,Distance walked (km),47.6
+4,A: By category,Distance walked (km),46.7
+5,A: By category,Distance walked (km),47.8
+6,A: By category,Distance walked (km),48.3
+7,A: By category,Distance walked (km),46.6
+8,A: By category,Distance walked (km),47.1
+9,A: By category,Distance walked (km),48.6
+10,A: By category,Distance walked (km),47.4
+1,A: By category,Late orders,244
+2,A: By category,Late orders,232
+3,A: By category,Late orders,108
+4,A: By category,Late orders,207
+5,A: By category,Late orders,273
+6,A: By category,Late orders,283
+7,A: By category,Late orders,215
+8,A: By category,Late orders,226
+9,A: By category,Late orders,287
+10,A: By category,Late orders,155
+1,A: By category,Crowded aisle minutes,174
+2,A: By category,Crowded aisle minutes,193
+3,A: By category,Crowded aisle minutes,184
+4,A: By category,Crowded aisle minutes,162
+5,A: By category,Crowded aisle minutes,180
+6,A: By category,Crowded aisle minutes,162
+7,A: By category,Crowded aisle minutes,159
+8,A: By category,Crowded aisle minutes,150
+9,A: By category,Crowded aisle minutes,171
+10,A: By category,Crowded aisle minutes,157
+1,A: By category,Average minutes to pack,13.3
+2,A: By category,Average minutes to pack,14.2
+3,A: By category,Average minutes to pack,6.4
+4,A: By category,Average minutes to pack,8.4
+5,A: By category,Average minutes to pack,11.6
+6,A: By category,Average minutes to pack,15.0
+7,A: By category,Average minutes to pack,11.9
+8,A: By category,Average minutes to pack,10.3
+9,A: By category,Average minutes to pack,17.5
+10,A: By category,Average minutes to pack,6.9
+1,A: By category,Cost of picker working time (Rs),2790
+2,A: By category,Cost of picker working time (Rs),2750
+3,A: By category,Cost of picker working time (Rs),2772
+4,A: By category,Cost of picker working time (Rs),2701
+5,A: By category,Cost of picker working time (Rs),2785
+6,A: By category,Cost of picker working time (Rs),2777
+7,A: By category,Cost of picker working time (Rs),2715
+8,A: By category,Cost of picker working time (Rs),2711
+9,A: By category,Cost of picker working time (Rs),2811
+10,A: By category,Cost of picker working time (Rs),2749
+1,B: Best sellers near counter,Orders packed,500
+2,B: Best sellers near counter,Orders packed,500
+3,B: Best sellers near counter,Orders packed,500
+4,B: Best sellers near counter,Orders packed,500
+5,B: Best sellers near counter,Orders packed,500
+6,B: Best sellers near counter,Orders packed,500
+7,B: Best sellers near counter,Orders packed,500
+8,B: Best sellers near counter,Orders packed,500
+9,B: Best sellers near counter,Orders packed,500
+10,B: Best sellers near counter,Orders packed,500
+1,B: Best sellers near counter,Distance walked (km),34.2
+2,B: Best sellers near counter,Distance walked (km),33.9
+3,B: Best sellers near counter,Distance walked (km),34.6
+4,B: Best sellers near counter,Distance walked (km),34.1
+5,B: Best sellers near counter,Distance walked (km),33.7
+6,B: Best sellers near counter,Distance walked (km),34.9
+7,B: Best sellers near counter,Distance walked (km),35.1
+8,B: Best sellers near counter,Distance walked (km),34.6
+9,B: Best sellers near counter,Distance walked (km),35.5
+10,B: Best sellers near counter,Distance walked (km),34.5
+1,B: Best sellers near counter,Late orders,75
+2,B: Best sellers near counter,Late orders,146
+3,B: Best sellers near counter,Late orders,0
+4,B: Best sellers near counter,Late orders,0
+5,B: Best sellers near counter,Late orders,0
+6,B: Best sellers near counter,Late orders,31
+7,B: Best sellers near counter,Late orders,88
+8,B: Best sellers near counter,Late orders,73
+9,B: Best sellers near counter,Late orders,208
+10,B: Best sellers near counter,Late orders,3
+1,B: Best sellers near counter,Crowded aisle minutes,222
+2,B: Best sellers near counter,Crowded aisle minutes,196
+3,B: Best sellers near counter,Crowded aisle minutes,203
+4,B: Best sellers near counter,Crowded aisle minutes,195
+5,B: Best sellers near counter,Crowded aisle minutes,202
+6,B: Best sellers near counter,Crowded aisle minutes,187
+7,B: Best sellers near counter,Crowded aisle minutes,192
+8,B: Best sellers near counter,Crowded aisle minutes,175
+9,B: Best sellers near counter,Crowded aisle minutes,207
+10,B: Best sellers near counter,Crowded aisle minutes,215
+1,B: Best sellers near counter,Average minutes to pack,5.1
+2,B: Best sellers near counter,Average minutes to pack,7.4
+3,B: Best sellers near counter,Average minutes to pack,2.8
+4,B: Best sellers near counter,Average minutes to pack,3.5
+5,B: Best sellers near counter,Average minutes to pack,3.5
+6,B: Best sellers near counter,Average minutes to pack,4.5
+7,B: Best sellers near counter,Average minutes to pack,5.2
+8,B: Best sellers near counter,Average minutes to pack,4.8
+9,B: Best sellers near counter,Average minutes to pack,9.0
+10,B: Best sellers near counter,Average minutes to pack,3.7
+1,B: Best sellers near counter,Cost of picker working time (Rs),2363
+2,B: Best sellers near counter,Cost of picker working time (Rs),2330
+3,B: Best sellers near counter,Cost of picker working time (Rs),2359
+4,B: Best sellers near counter,Cost of picker working time (Rs),2315
+5,B: Best sellers near counter,Cost of picker working time (Rs),2338
+6,B: Best sellers near counter,Cost of picker working time (Rs),2355
+7,B: Best sellers near counter,Cost of picker working time (Rs),2364
+8,B: Best sellers near counter,Cost of picker working time (Rs),2320
+9,B: Best sellers near counter,Cost of picker working time (Rs),2412
+10,B: Best sellers near counter,Cost of picker working time (Rs),2376
+1,C: Best sellers spread out,Orders packed,500
+2,C: Best sellers spread out,Orders packed,500
+3,C: Best sellers spread out,Orders packed,500
+4,C: Best sellers spread out,Orders packed,500
+5,C: Best sellers spread out,Orders packed,500
+6,C: Best sellers spread out,Orders packed,500
+7,C: Best sellers spread out,Orders packed,500
+8,C: Best sellers spread out,Orders packed,500
+9,C: Best sellers spread out,Orders packed,500
+10,C: Best sellers spread out,Orders packed,500
+1,C: Best sellers spread out,Distance walked (km),36.3
+2,C: Best sellers spread out,Distance walked (km),36.1
+3,C: Best sellers spread out,Distance walked (km),35.9
+4,C: Best sellers spread out,Distance walked (km),35.1
+5,C: Best sellers spread out,Distance walked (km),34.9
+6,C: Best sellers spread out,Distance walked (km),36.9
+7,C: Best sellers spread out,Distance walked (km),37.2
+8,C: Best sellers spread out,Distance walked (km),36.1
+9,C: Best sellers spread out,Distance walked (km),37.0
+10,C: Best sellers spread out,Distance walked (km),36.2
+1,C: Best sellers spread out,Late orders,34
+2,C: Best sellers spread out,Late orders,130
+3,C: Best sellers spread out,Late orders,0
+4,C: Best sellers spread out,Late orders,0
+5,C: Best sellers spread out,Late orders,0
+6,C: Best sellers spread out,Late orders,16
+7,C: Best sellers spread out,Late orders,82
+8,C: Best sellers spread out,Late orders,35
+9,C: Best sellers spread out,Late orders,187
+10,C: Best sellers spread out,Late orders,1
+1,C: Best sellers spread out,Crowded aisle minutes,94
+2,C: Best sellers spread out,Crowded aisle minutes,108
+3,C: Best sellers spread out,Crowded aisle minutes,91
+4,C: Best sellers spread out,Crowded aisle minutes,87
+5,C: Best sellers spread out,Crowded aisle minutes,111
+6,C: Best sellers spread out,Crowded aisle minutes,103
+7,C: Best sellers spread out,Crowded aisle minutes,94
+8,C: Best sellers spread out,Crowded aisle minutes,112
+9,C: Best sellers spread out,Crowded aisle minutes,110
+10,C: Best sellers spread out,Crowded aisle minutes,101
+1,C: Best sellers spread out,Average minutes to pack,4.2
+2,C: Best sellers spread out,Average minutes to pack,6.5
+3,C: Best sellers spread out,Average minutes to pack,2.7
+4,C: Best sellers spread out,Average minutes to pack,3.0
+5,C: Best sellers spread out,Average minutes to pack,3.3
+6,C: Best sellers spread out,Average minutes to pack,4.2
+7,C: Best sellers spread out,Average minutes to pack,5.0
+8,C: Best sellers spread out,Average minutes to pack,4.3
+9,C: Best sellers spread out,Average minutes to pack,7.9
+10,C: Best sellers spread out,Average minutes to pack,3.3
+1,C: Best sellers spread out,Cost of picker working time (Rs),2304
+2,C: Best sellers spread out,Cost of picker working time (Rs),2316
+3,C: Best sellers spread out,Cost of picker working time (Rs),2291
+4,C: Best sellers spread out,Cost of picker working time (Rs),2242
+5,C: Best sellers spread out,Cost of picker working time (Rs),2287
+6,C: Best sellers spread out,Cost of picker working time (Rs),2338
+7,C: Best sellers spread out,Cost of picker working time (Rs),2335
+8,C: Best sellers spread out,Cost of picker working time (Rs),2307
+9,C: Best sellers spread out,Cost of picker working time (Rs),2366
+10,C: Best sellers spread out,Cost of picker working time (Rs),2318
