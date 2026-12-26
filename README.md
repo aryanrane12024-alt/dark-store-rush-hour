@@ -1,6 +1,6 @@
 # Dark Store Rush Hour: Shelf Layout Optimization
 
-In quick-commerce dark stores, placing fast-moving SKUs closest to the packing counter minimizes walking distance—but concentrates pickers into the same narrow aisles. This discrete-event simulation tests three shelf slotting strategies across 500 daily orders and 4 pickers to find which layout actually minimizes late deliveries under a 10-minute SLA.
+In quick-commerce dark stores, placing fast-moving SKUs closest to the packing counter minimizes walking distance—but concentrates pickers into the same narrow aisles. This time step simulation tests three shelf slotting strategies across 500 daily orders and 4 pickers to find which layout actually minimizes late deliveries with a 10 minute packing target.
 
 ---
 
@@ -9,7 +9,7 @@ In quick-commerce dark stores, placing fast-moving SKUs closest to the packing c
 https://github.com/user-attachments/assets/c099dd5d-374b-48ba-9623-3f88f2eccbdd
 
 
-
+The video shows one of the 10 simulated days. The results below are averages.
 ---
 
 ## Shelf Layout Strategies Tested
@@ -39,7 +39,8 @@ All shelf plans learn SKU demand from 3,000 historical orders (`history`) and ar
 
 ## Power BI Executive Dashboard
 
-<img width="1541" height="866" alt="dashboard_preview" src="https://github.com/user-attachments/assets/044c6b8f-4d68-4a35-adf3-75abe10ef7bd" />
+<img width="1542" height="866" alt="dashboard_preview" src="https://github.com/user-attachments/assets/5c9eb601-5acd-43b9-84ac-ac296c51c0b5" />
+
 
 
 ---
@@ -48,7 +49,7 @@ All shelf plans learn SKU demand from 3,000 historical orders (`history`) and ar
 
 * **Simulated Store Footprint:** 10 aisles × 20 shelf slots (200 SKUs), 3 m aisle spacing, and a single packing counter at `(0, 0)`.
 * **Order & Labor Parameters:** 500 orders arriving over a 9-hour shift (peaking mid-shift), 4 pickers walking at `1.0 m/s`, `8 s` pick time per item, `30 s` packing time per order, and a `10-minute` late-order threshold.
-* **Congestion Penalty:** Whenever two or more pickers occupy the same aisle simultaneously, walking speed drops to **50% (`0.5 m/s`)**.
+* **Congestion Penalty:** Whenever two or more pickers occupy the same aisle simultaneously, pickers walk and pick at half speed.
 * **Scope Simplifications:** Assumes no stockouts, replenishment wave delays, batch multi-order picking, or picker fatigue/breaks.
 
 ---
@@ -63,7 +64,7 @@ All shelf plans learn SKU demand from 3,000 historical orders (`history`) and ar
 
 ## Repository Files
 
-* `dark_store_rush_hour.ipynb` — Python discrete-event simulation & animation generator (Google Colab ready)
+* `dark_store_rush_hour.ipynb` — Python time step simulation & animation generator (Google Colab ready)
 * `dark_store_rush.mp4` — Side-by-side rush-hour simulation playback
 * `results.csv` — Raw 10-day output metrics across all three shelf plans
 * `dark_store_dashboard.pbix` — Interactive Power BI Desktop report
